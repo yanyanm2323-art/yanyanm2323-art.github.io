@@ -86,7 +86,7 @@ const TRANSLATIONS = {
     about_p1:
       "I am <strong>Yanyan Miao</strong>, a <strong>BEng Data Science</strong> undergraduate at the Academy of Artificial Intelligence and Advanced Technology, <strong>Xi'an Jiaotong-Liverpool University (Entrepreneur College, Taicang)</strong>.",
     about_p2:
-      "I enjoy turning vague ideas into usable tools—sitting at the intersection of <strong>AI &amp; big data systems</strong>, <strong>video streaming latency analysis</strong>, and thoughtful local-first application engineering. This GitHub Pages site mirrors my Living Archive at <strong>yanyanm2323.com</strong> while highlighting reproducible systems coursework.",
+      "I enjoy turning vague ideas into usable tools—sitting at the intersection of <strong>AI &amp; big data systems</strong>, <strong>video streaming latency analysis</strong>, and thoughtful local-first application engineering. This space brings together reproducible systems coursework, software prototypes, and ongoing engineering notes.",
     res_kicker: "SHORT RESUME",
     res_headline: "No grand title yet—just building & measuring.",
     res_f1_l: "Affiliation",
@@ -113,7 +113,7 @@ const TRANSLATIONS = {
     hero_meta_right: "2026 — 持续更新中",
     hero_title: "我做一些小小的数字产品，<em>试着理解一些更大的问题。</em>",
     hero_lead:
-      "我是苗严严（Yanyan Miao），西交利物浦大学创业家学院（太仓）数据科学专业本科生。我热衷于打造 Local-first 实用软件，同时探索网络视频流延迟优化、Hadoop 与 Apache Spark 分布式计算及机器学习流水线。",
+      "我是苗妍妍（Yanyan Miao），西交利物浦大学创业家学院（太仓）数据科学专业本科生。我热衷于打造 Local-first 实用软件，同时探索网络视频流延迟优化、Hadoop 与 Apache Spark 分布式计算及机器学习流水线。",
     cta_work: "查看精选作品 ↘",
     cta_now: "我最近在做什么 ↗",
     hero_aside: "这不是一个完成品展览，更像一份正在编辑的工作台——记录原型、实测基准与真实取舍。",
@@ -178,9 +178,9 @@ const TRANSLATIONS = {
     about_kicker: "04 / 关于我",
     about_title: "数据科学与系统工程工作台。",
     about_p1:
-      "我是 <strong>苗严严（Yanyan Miao）</strong>，现就读于 <strong>西交利物浦大学创业家学院（太仓）</strong> 人工智能与先进计算学院 <strong>数据科学（BEng Data Science）</strong> 本科专业。",
+      "我是 <strong>苗妍妍（Yanyan Miao）</strong>，现就读于 <strong>西交利物浦大学创业家学院（太仓）</strong> 人工智能与先进计算学院 <strong>数据科学（BEng Data Science）</strong> 本科专业。",
     about_p2:
-      "我喜欢把模糊的想法做成顺手的工具——工作集中在 <strong>AI 与大数据系统</strong>、<strong>视频流传输延迟分析</strong> 以及克制可靠的 Local-first 应用开发。本 GitHub Pages 主页与个人主站 <strong>yanyanm2323.com</strong> 保持一致视觉风格，并重点呈现可复现的系统工程实践。",
+      "我喜欢把模糊的想法做成顺手的工具——工作集中在 <strong>AI 与大数据系统</strong>、<strong>视频流传输延迟分析</strong> 以及克制可靠的 Local-first 应用开发。这里汇集了我的系统工程实践、软件原型以及持续更新的阶段性思考。",
     res_kicker: "简短履历",
     res_headline: "目前没有一个很大的 title——边做边测。",
     res_f1_l: "学校与校区",
