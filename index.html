@@ -1,252 +1,417 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Yanyan Miao — Data Science &amp; Systems Portfolio</title>
-  <meta name="description" content="Personal academic homepage of Yanyan Miao, Data Science undergraduate at XJTLU Entrepreneur College (Taicang), exploring AI, big data, local-first applications, and video streaming latency optimization." />
+  <title>YANYAN / LIVING ARCHIVE — Data Science &amp; Systems Portfolio</title>
+  <meta name="description" content="Personal academic and project archive of Yanyan Miao, Data Science undergraduate at XJTLU Entrepreneur College (Taicang), exploring networked video streaming, distributed computing, and local-first software." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="site-header">
-    <nav class="nav-container" aria-label="Primary navigation">
-      <a href="#top" class="brand">Yanyan Miao</a>
-      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+    <a href="#top" class="brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span>YANYAN / LIVING ARCHIVE</span>
+    </a>
+
+    <nav aria-label="Primary navigation">
       <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#interests">Interests</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li>
-          <button id="theme-toggle" class="theme-btn" type="button" aria-label="Switch color theme">
-            Dark
-          </button>
-        </li>
+        <li><a href="#work" data-i18n="nav_work">Work</a></li>
+        <li><a href="#now" data-i18n="nav_now">Now</a></li>
+        <li><a href="#notes" data-i18n="nav_notes">Notes</a></li>
+        <li><a href="#about" data-i18n="nav_about">About</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
       </ul>
     </nav>
+
+    <div class="header-actions">
+      <button id="lang-toggle" class="lang-btn" type="button" aria-label="Switch language">中</button>
+    </div>
   </header>
 
   <main id="top">
+    <!-- Hero -->
     <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <p class="eyebrow">DATA SCIENCE · XJTLU ENTREPRENEUR COLLEGE (TAICANG)</p>
-          <h1>Yanyan Miao</h1>
-          <p class="subtitle">
-            Undergraduate in <strong>Data Science</strong>, Academy of Artificial Intelligence and Advanced Technology
+      <div class="hero-meta mono">
+        <span data-i18n="hero_meta_left">PERSONAL ARCHIVE · BENG DATA SCIENCE · XJTLU TAICANG</span>
+        <span class="accent-meta" data-i18n="hero_meta_right">2026 — ALWAYS IN PROGRESS</span>
+      </div>
+
+      <div class="hero-grid">
+        <div>
+          <h1 class="hero-title" data-i18n-html="hero_title">
+            I build small digital things <em>to understand bigger questions.</em>
+          </h1>
+          <p class="hero-lead" data-i18n="hero_lead">
+            I am Yanyan Miao, a Data Science undergraduate at Xi'an Jiaotong-Liverpool University (Entrepreneur College, Taicang). I build local-first applications and study networked video streaming, latency trade-offs, and distributed computing on Hadoop and Apache Spark.
           </p>
-          <p class="lead">
-            I build local-first applications and practical software tools that turn everyday workflows into clean, reliable experiences while keeping users in control of their data. Alongside application development, I focus on AI, big data systems, and video streaming optimization &amp; latency analysis.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">Explore Projects</a>
-            <a class="btn btn-secondary" href="https://github.com/yanyanm2323-art" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
-            <a class="btn btn-ghost" href="https://yanyanm2323.com/" target="_blank" rel="noopener noreferrer">Living Archive &rarr;</a>
+          <div class="hero-cta-row">
+            <a href="#work" class="btn btn-primary" data-i18n="cta_work">View Selected Work ↘</a>
+            <a href="#now" class="btn btn-outline" data-i18n="cta_now">What I'm Doing Now ↗</a>
+            <a href="https://yanyanm2323.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">yanyanm2323.com ↗</a>
           </div>
         </div>
-        <aside class="hero-card" aria-label="Quick profile summary">
-          <div class="avatar-monogram" aria-hidden="true">YM</div>
-          <div class="profile-meta">
-            <div class="meta-row">
-              <span class="meta-label">Affiliation</span>
-              <span class="meta-value">Xi'an Jiaotong-Liverpool University</span>
-            </div>
-            <div class="meta-row">
-              <span class="meta-label">Campus</span>
-              <span class="meta-value">Entrepreneur College (Taicang)</span>
-            </div>
-            <div class="meta-row">
-              <span class="meta-label">Major</span>
-              <span class="meta-value">BEng Data Science</span>
-            </div>
-            <div class="meta-row">
-              <span class="meta-label">Focus</span>
-              <span class="meta-value">AI · Big Data · Streaming Latency · Apps</span>
-            </div>
+
+        <aside class="hero-aside" aria-label="Archive status">
+          <div class="live-badge">
+            <span class="live-pulse" aria-hidden="true"></span>
+            <span class="live-label">LIVE</span>
+            <span class="live-sub">GITHUB.IO</span>
           </div>
+          <p class="aside-note" data-i18n="hero_aside">
+            Not a polished exhibition of finished trophies—more like an active workbench tracking prototypes, benchmarks, and engineering notes.
+          </p>
+          <span class="aside-stamp" data-i18n="hero_stamp">STILL FIGURING IT OUT</span>
         </aside>
       </div>
     </section>
 
-    <section id="about" class="section section-alt">
-      <div class="container">
-        <h2 class="section-title">About Me</h2>
-        <div class="about-grid">
-          <p>
-            I am a Data Science undergraduate at Xi'an Jiaotong-Liverpool University (Entrepreneur College, Taicang). My work sits at the intersection of <strong>data-driven computing</strong> and <strong>thoughtful software engineering</strong>—combining distributed analytics frameworks with responsive, user-respecting local applications.
-          </p>
-          <p>
-            Recently, my academic interest has centered on how transport protocols and system architectures shape end-to-end user experience: from <strong>video streaming system optimization and network latency analysis</strong> over TCP/UDP to scalable batch and machine learning pipelines built on <strong>Hadoop MapReduce and Apache Spark</strong>.
-          </p>
+    <!-- 01 / Selected Work -->
+    <section id="work" class="section-wrap">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker" data-i18n="work_kicker">01 / SELECTED WORK</div>
+          <h2 class="section-title" data-i18n="work_title">Systems, prototypes &amp; tools.</h2>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" type="button" data-filter="all" data-i18n="filter_all">All (4)</button>
+          <button class="filter-btn" type="button" data-filter="systems" data-i18n="filter_systems">Systems &amp; ML</button>
+          <button class="filter-btn" type="button" data-filter="apps" data-i18n="filter_apps">Apps &amp; Tools</button>
         </div>
       </div>
-    </section>
 
-    <section id="interests" class="section">
-      <div class="container">
-        <h2 class="section-title">Technical Interests &amp; Skills</h2>
-        <div class="cards-grid four-col">
-          <article class="card">
-            <span class="card-tag">01 · Intelligence</span>
-            <h3>AI &amp; Machine Learning</h3>
-            <p>Supervised modeling, feature pipelines, and scalable model evaluation using Spark MLlib and scikit-learn.</p>
-            <div class="pill-row">
-              <span class="pill">Python</span>
-              <span class="pill">Spark MLlib</span>
-              <span class="pill">scikit-learn</span>
-            </div>
-          </article>
-
-          <article class="card">
-            <span class="card-tag">02 · Systems</span>
-            <h3>Video Streaming &amp; Latency</h3>
-            <p>Socket-level media delivery, MTU-aware UDP fragmentation, TCP congestion &amp; HOL-blocking analysis, and QoE measurement.</p>
-            <div class="pill-row">
-              <span class="pill">TCP / UDP</span>
-              <span class="pill">OpenCV</span>
-              <span class="pill">Wireshark</span>
-            </div>
-          </article>
-
-          <article class="card">
-            <span class="card-tag">03 · Scale</span>
-            <h3>Big Data &amp; Distributed Computing</h3>
-            <p>MapReduce execution models, HDFS storage concepts, and in-memory DAG computation on Apache Spark.</p>
-            <div class="pill-row">
-              <span class="pill">Hadoop</span>
-              <span class="pill">PySpark</span>
-              <span class="pill">MapReduce</span>
-            </div>
-          </article>
-
-          <article class="card">
-            <span class="card-tag">04 · Craft</span>
-            <h3>Application Development</h3>
-            <p>Designing local-first desktop apps and lightweight web utilities with encrypted storage and clear UX.</p>
-            <div class="pill-row">
-              <span class="pill">macOS</span>
-              <span class="pill">HTML / CSS / JS</span>
-              <span class="pill">Git</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects" class="section section-alt">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Selected Work &amp; Coursework Projects</h2>
-          <div class="filter-group" role="tablist" aria-label="Filter projects">
-            <button class="filter-btn active" data-filter="all" type="button">All</button>
-            <button class="filter-btn" data-filter="app" type="button">Apps</button>
-            <button class="filter-btn" data-filter="systems" type="button">Networking</button>
-            <button class="filter-btn" data-filter="data" type="button">Big Data &amp; AI</button>
+      <div class="work-list">
+        <!-- Project 01 (Featured First): Course Systems Project -->
+        <article class="project-item" data-category="systems">
+          <div class="project-visual">
+            <img src="systems-showcase.png" alt="TCP/UDP video streaming latency chart and Hadoop vs Spark benchmark dashboard" />
           </div>
-        </div>
-
-        <div class="cards-grid three-col">
-          <article class="project-card" data-category="app">
-            <div class="project-top">
-              <span class="badge badge-teal">Featured App</span>
-              <span class="project-year">macOS · Local-First</span>
+          <div class="project-copy">
+            <div class="project-index-row">
+              <span class="project-num">01 · SYSTEMS / DISTRIBUTED</span>
+              <span class="project-status" data-i18n="p1_status">VERIFIED BENCHMARKS</span>
             </div>
-            <h3>OPC Asset Manager</h3>
-            <p>
-              A local-first macOS application for tracking personal assets, consumables, and credentials. Designed around encrypted local storage and macOS Keychain integration to keep sensitive inventory data fully under user control.
+            <h3 class="project-title" data-i18n="p1_title">TCP/UDP Video Streaming &amp; Spark ML</h3>
+            <p class="project-summary" data-i18n="p1_summary">
+              End-to-end systems lab comparing custom TCP and MTU-safe UDP JPEG video streaming under emulated packet loss, paired with multi-scale Hadoop MapReduce vs. Apache Spark WordCount benchmarks and a leak-free Spark MLlib classification pipeline.
             </p>
-            <div class="project-links">
-              <a href="https://github.com/yanyanm2323-art/opc-asset-manager-showcase" target="_blank" rel="noopener noreferrer">Case Study &rarr;</a>
-              <a href="https://yanyanm2323.com/" target="_blank" rel="noopener noreferrer">Living Archive &rarr;</a>
+            <div class="tag-row">
+              <span class="tag">TCP / UDP</span>
+              <span class="tag">Wireshark</span>
+              <span class="tag">Hadoop &amp; Spark</span>
+              <span class="tag">MLlib</span>
             </div>
-          </article>
+            <details class="project-drawer">
+              <summary data-i18n="drawer_toggle">Open project notes</summary>
+              <div class="drawer-body">
+                <p data-i18n="p1_detail_intro">Measured on Apple Silicon with real packet captures and reproducible pipelines:</p>
+                <ul>
+                  <li data-i18n="p1_b1">Video Streaming (Q1): 18-byte MTU-safe UDP fragmentation (&le;1,446 B IPv4) cuts jitter 10.5&times; vs. TCP (0.56 ms vs. 5.91 ms) under 50 ms RTT / 1.5% loss while quantifying fragmentation-amplified frame drops.</li>
+                  <li data-i18n="p1_b2">Hadoop vs. Spark (Q4): On a 50 MB corpus (7.45M words), Spark DataFrame completes in 2.97 s (2.7&times; faster than Hadoop MR 8.00 s), and cached RDD passes average 0.66 s.</li>
+                  <li data-i18n="p1_b3">Spark MLlib (Q5): Internal 80/20 validation selects Random Forest (depth=3, 20 trees; 100% Val F1), achieving 99.17% blind accuracy (119/120) on held-out test data.</li>
+                </ul>
+              </div>
+            </details>
+            <div class="project-footer">
+              <a href="https://github.com/yanyanm2323-art" target="_blank" rel="noopener noreferrer" class="project-link" data-i18n="p1_link">Explore GitHub Profile</a>
+              <a href="https://github.com/yanyanm2323-art" target="_blank" rel="noopener noreferrer" class="circle-arrow" aria-label="Open GitHub">↗</a>
+            </div>
+          </div>
+        </article>
 
-          <article class="project-card" data-category="systems">
-            <div class="project-top">
-              <span class="badge badge-navy">CSI205TC</span>
-              <span class="project-year">Networking &amp; QoE</span>
+        <!-- Project 02: OPC Asset Manager -->
+        <article class="project-item reverse" data-category="apps">
+          <div class="project-visual">
+            <img src="opc-showcase.png" alt="OPC Asset Manager desktop interface showcase" />
+          </div>
+          <div class="project-copy">
+            <div class="project-index-row">
+              <span class="project-num">02 · APP / LOCAL-FIRST</span>
+              <span class="project-status" data-i18n="p2_status">DOCUMENTED</span>
             </div>
-            <h3>TCP vs. UDP Video Streaming Benchmark</h3>
-            <p>
-              Python socket video streaming system implementing length-prefixed TCP framing and MTU-safe UDP chunk reassembly. Evaluated under lossless and impaired links with Wireshark to quantify retransmission jitter, frame delivery, and real-time latency trade-offs.
+            <h3 class="project-title" data-i18n="p2_title">OPC Asset Manager</h3>
+            <p class="project-summary" data-i18n="p2_summary">
+              A local-first macOS desktop application for organizing fixed assets, consumables, and sensitive credentials using encrypted local storage and system Keychain integration—keeping data entirely under user control.
             </p>
-            <div class="project-links">
-              <span class="muted-note">Python · OpenCV · Wireshark · dummynet</span>
+            <div class="tag-row">
+              <span class="tag">Local-first</span>
+              <span class="tag">macOS</span>
+              <span class="tag">Security</span>
             </div>
-          </article>
+            <details class="project-drawer">
+              <summary data-i18n="drawer_toggle">Open project notes</summary>
+              <div class="drawer-body">
+                <p data-i18n="p2_detail">
+                  Designed around offline resilience and zero third-party cloud lock-in: supports multi-criteria filtering, depreciation tracking, encrypted backups, and Excel import/export without sending personal records to external servers.
+                </p>
+              </div>
+            </details>
+            <div class="project-footer">
+              <a href="https://github.com/yanyanm2323-art/opc-asset-manager-privacy" target="_blank" rel="noopener noreferrer" class="project-link" data-i18n="p2_link">View Project Repository</a>
+              <a href="https://github.com/yanyanm2323-art/opc-asset-manager-privacy" target="_blank" rel="noopener noreferrer" class="circle-arrow" aria-label="Open OPC repository">↗</a>
+            </div>
+          </div>
+        </article>
 
-          <article class="project-card" data-category="data">
-            <div class="project-top">
-              <span class="badge badge-navy">CSI205TC</span>
-              <span class="project-year">Hadoop &amp; Spark</span>
+        <!-- Project 03: MediaCrawler Workspace -->
+        <article class="project-item" data-category="systems">
+          <div class="project-visual">
+            <img src="media-crawler-showcase.png" alt="MediaCrawler Workspace dashboard showcase" />
+          </div>
+          <div class="project-copy">
+            <div class="project-index-row">
+              <span class="project-num">03 · WEB / DATA</span>
+              <span class="project-status" data-i18n="p3_status">LOCAL PROTOTYPE</span>
             </div>
-            <h3>Distributed WordCount &amp; Spark ML Pipeline</h3>
-            <p>
-              End-to-end comparison of pure-Python MapReduce, Hadoop Streaming, and PySpark RDD/DataFrame execution across scaled text corpora, paired with a Spark MLlib classification pipeline for body-posture recognition.
+            <h3 class="project-title" data-i18n="p3_title">MediaCrawler Workspace</h3>
+            <p class="project-summary" data-i18n="p3_summary">
+              A local data-collection workbench turning ad-hoc media scraping scripts into structured tasks, scheduled subscriptions, credential vaults, and browsable local files inside a unified dashboard.
             </p>
-            <div class="project-links">
-              <span class="muted-note">Hadoop 3.5 · Spark 3.5 · PySpark MLlib</span>
+            <div class="tag-row">
+              <span class="tag">Task Design</span>
+              <span class="tag">Crawler</span>
+              <span class="tag">Dashboard</span>
             </div>
-          </article>
-        </div>
+            <details class="project-drawer">
+              <summary data-i18n="drawer_toggle">Open project notes</summary>
+              <div class="drawer-body">
+                <p data-i18n="p3_detail">
+                  Separates task configuration, queue status, media/comment extraction toggles, and cleaned dataset archives so exploratory data pipelines stay observable and repeatable.
+                </p>
+              </div>
+            </details>
+            <div class="project-footer">
+              <a href="https://yanyanm2323.com/content/media-crawler-workspace" target="_blank" rel="noopener noreferrer" class="project-link" data-i18n="p3_link">Read Case Note on Archive</a>
+              <a href="https://yanyanm2323.com/content/media-crawler-workspace" target="_blank" rel="noopener noreferrer" class="circle-arrow" aria-label="Read MediaCrawler case note">↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 04: Mahjong Assistant -->
+        <article class="project-item reverse" data-category="apps">
+          <div class="project-visual">
+            <img src="mahjong-showcase.png" alt="Mahjong Assistant mobile UI screens" />
+          </div>
+          <div class="project-copy">
+            <div class="project-index-row">
+              <span class="project-num">04 · MOBILE / IN PROGRESS</span>
+              <span class="project-status" data-i18n="p4_status">BUILDING</span>
+            </div>
+            <h3 class="project-title" data-i18n="p4_title">Mahjong Assistant</h3>
+            <p class="project-summary" data-i18n="p4_summary">
+              A mobile utility prototype combining table photo recognition, rapid manual hand editing, missing-suit tracking, shanten calculation, and real-time discard suggestions.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Mobile UI</span>
+              <span class="tag">Recognition</span>
+              <span class="tag">Utility</span>
+            </div>
+            <details class="project-drawer">
+              <summary data-i18n="drawer_toggle">Open project notes</summary>
+              <div class="drawer-body">
+                <p data-i18n="p4_detail">
+                  Built around a four-step loop—capture table state, verify or adjust tiles in seconds, inspect shanten &amp; wait probabilities, and review river discards—focusing on low-friction mobile interaction.
+                </p>
+              </div>
+            </details>
+            <div class="project-footer">
+              <a href="https://yanyanm2323.com/content/mahjong-assistant" target="_blank" rel="noopener noreferrer" class="project-link" data-i18n="p4_link">Read Progress Note</a>
+              <a href="https://yanyanm2323.com/content/mahjong-assistant" target="_blank" rel="noopener noreferrer" class="circle-arrow" aria-label="Read Mahjong Assistant note">↗</a>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section id="education" class="section">
-      <div class="container">
-        <h2 class="section-title">Education</h2>
-        <div class="timeline-card">
-          <div class="timeline-header">
+    <!-- 02 / NOW (Dark Contrast Band) -->
+    <section id="now" class="section-wrap now-section">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker" data-i18n="now_kicker">02 / NOW</div>
+          <h2 class="section-title" data-i18n="now_title">What's on the desk.</h2>
+        </div>
+      </div>
+
+      <div class="now-grid">
+        <div class="now-card">
+          <div class="now-card-head mono">
+            <span class="live-pulse" aria-hidden="true"></span>
+            <span data-i18n="now_badge">CURRENT FOCUS · 2026</span>
+          </div>
+          <h3 class="now-statement" data-i18n="now_statement">
+            Turning prototypes into clearer stories.
+          </h3>
+          <p class="now-sub" data-i18n="now_sub">
+            Connecting low-level networking &amp; distributed computing measurements with clean, dependable software that people actually enjoy using every day.
+          </p>
+        </div>
+
+        <ol class="now-list">
+          <li>
+            <span class="now-num">01</span>
             <div>
-              <h3>Xi'an Jiaotong-Liverpool University (XJTLU)</h3>
-              <p class="timeline-role">BEng in Data Science · Academy of Artificial Intelligence and Advanced Technology (Entrepreneur College, Taicang)</p>
+              <h4 class="now-item-title" data-i18n="now_i1_t">Shipping working sites, systems, and local-first apps</h4>
+              <p class="now-item-desc" data-i18n="now_i1_d">From socket-level TCP/UDP video delivery and Spark ML pipelines to practical desktop and mobile utilities.</p>
             </div>
-            <span class="timeline-date">2024 — Present</span>
+          </li>
+          <li>
+            <span class="now-num">02</span>
+            <div>
+              <h4 class="now-item-title" data-i18n="now_i2_t">Documenting process, trade-offs, and honest benchmarks</h4>
+              <p class="now-item-desc" data-i18n="now_i2_d">Keeping packet traces, failure modes, and ablation results visible instead of hiding behind polished headlines.</p>
+            </div>
+          </li>
+          <li>
+            <span class="now-num">03</span>
+            <div>
+              <h4 class="now-item-title" data-i18n="now_i3_t">Building before adopting a grand title</h4>
+              <p class="now-item-desc" data-i18n="now_i3_d">Learning across Data Science, AI, and systems engineering by making concrete things work first.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 03 / NOTES (Staggered Draft Cards) -->
+    <section id="notes" class="section-wrap notes-section">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker" data-i18n="notes_kicker">03 / NOTES · DRAFTS WELCOME</div>
+          <h2 class="section-title" data-i18n="notes_title">Working notes &amp; fragments.</h2>
+        </div>
+        <a href="https://yanyanm2323.com/" target="_blank" rel="noopener noreferrer" class="project-link" data-i18n="notes_all">All notes on yanyanm2323.com ↗</a>
+      </div>
+
+      <div class="notes-grid">
+        <a href="https://yanyanm2323.com/content/project-without-launch-day" target="_blank" rel="noopener noreferrer" class="note-card">
+          <div>
+            <div class="note-date">2026 / 07 / 14</div>
+            <h3 class="note-title" data-i18n="n1_t">opc-asset-manager 7.14</h3>
+            <p class="note-excerpt" data-i18n="n1_d">Notes on building a practical tool without waiting for a dramatic launch day—letting daily friction guide architecture.</p>
           </div>
-          <p class="timeline-desc">
-            Relevant coursework includes Networking and Distributed Computing (CSI205TC), Data Structures &amp; Algorithms, Machine Learning Foundations, Database Systems, and Software Engineering.
+          <span class="note-read" data-i18n="note_read">Read on Living Archive ↗</span>
+        </a>
+
+        <a href="https://yanyanm2323.com/content/local-first-product-decision" target="_blank" rel="noopener noreferrer" class="note-card">
+          <div>
+            <div class="note-date">2026 / 08 / 13</div>
+            <h3 class="note-title" data-i18n="n2_t">Local-first is also a product decision</h3>
+            <p class="note-excerpt" data-i18n="n2_d">Why owning encrypted files locally is not just a backend preference, but a clear promise of trust and speed.</p>
+          </div>
+          <span class="note-read" data-i18n="note_read">Read on Living Archive ↗</span>
+        </a>
+
+        <a href="https://yanyanm2323.com/content/useful-before-grand-name" target="_blank" rel="noopener noreferrer" class="note-card">
+          <div>
+            <div class="note-date">2026 / 08 / 13</div>
+            <h3 class="note-title" data-i18n="n3_t">Make it useful before giving it a grand name</h3>
+            <p class="note-excerpt" data-i18n="n3_d">Start from real latency traces, clean interfaces, and working loops; clarity earns its label later.</p>
+          </div>
+          <span class="note-read" data-i18n="note_read">Read on Living Archive ↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 04 / ABOUT -->
+    <section id="about" class="section-wrap">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker" data-i18n="about_kicker">04 / ABOUT</div>
+          <h2 class="section-title" data-i18n="about_title">Data Science &amp; Systems Workbench.</h2>
+        </div>
+      </div>
+
+      <div class="about-grid">
+        <div class="monogram-block" aria-hidden="true">
+          <div class="concentric">
+            <span></span><span></span><span></span>
+            <div class="monogram-letter">Y</div>
+          </div>
+          <span class="monogram-caption">NOT A LOGO · JUST A MARK</span>
+        </div>
+
+        <div class="about-copy">
+          <p data-i18n-html="about_p1">
+            I am <strong>Yanyan Miao</strong>, a <strong>BEng Data Science</strong> undergraduate at the Academy of Artificial Intelligence and Advanced Technology, <strong>Xi'an Jiaotong-Liverpool University (Entrepreneur College, Taicang)</strong>.
           </p>
+          <p data-i18n-html="about_p2">
+            I enjoy turning vague ideas into usable tools—sitting at the intersection of <strong>AI &amp; big data systems</strong>, <strong>video streaming latency analysis</strong>, and thoughtful local-first application engineering. This GitHub Pages site mirrors my Living Archive at <strong>yanyanm2323.com</strong> while highlighting reproducible systems coursework.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Websites</span>
+            <span class="tag">Systems</span>
+            <span class="tag">Apps</span>
+            <span class="tag">AI &amp; Big Data</span>
+            <span class="tag">EN / 中</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="section section-alt">
-      <div class="container">
-        <h2 class="section-title">Contact</h2>
-        <p class="contact-intro">
-          Always happy to discuss data science, video streaming latency analysis, distributed systems, or practical local-first software projects.
-        </p>
-        <div class="contact-grid">
-          <div class="contact-item">
-            <span class="meta-label">University Email</span>
-            <a href="mailto:Yanyan.Miao24@student.xjtlu.edu.cn">Yanyan.Miao24@student.xjtlu.edu.cn</a>
-            <button class="copy-btn" type="button" data-copy="Yanyan.Miao24@student.xjtlu.edu.cn">Copy</button>
-          </div>
-          <div class="contact-item">
-            <span class="meta-label">Personal Email</span>
-            <a href="mailto:yanyanm2323@gmail.com">yanyanm2323@gmail.com</a>
-            <button class="copy-btn" type="button" data-copy="yanyanm2323@gmail.com">Copy</button>
-          </div>
-          <div class="contact-item">
-            <span class="meta-label">GitHub</span>
-            <a href="https://github.com/yanyanm2323-art" target="_blank" rel="noopener noreferrer">github.com/yanyanm2323-art</a>
-          </div>
-          <div class="contact-item">
-            <span class="meta-label">Personal Site</span>
-            <a href="https://yanyanm2323.com/" target="_blank" rel="noopener noreferrer">yanyanm2323.com</a>
-          </div>
+    <!-- Short Resume Band -->
+    <section class="resume-band" aria-label="Short resume">
+      <div>
+        <div class="mono" style="color: var(--muted);" data-i18n="res_kicker">SHORT RESUME</div>
+        <h3 class="resume-headline" data-i18n="res_headline">No grand title yet—just building &amp; measuring.</h3>
+      </div>
+
+      <div class="resume-facts">
+        <div>
+          <span class="fact-label" data-i18n="res_f1_l">Affiliation</span>
+          <span class="fact-val" data-i18n="res_f1_v">XJTLU Entrepreneur College (Taicang)</span>
         </div>
+        <div>
+          <span class="fact-label" data-i18n="res_f2_l">Major</span>
+          <span class="fact-val" data-i18n="res_f2_v">BEng Data Science</span>
+        </div>
+        <div>
+          <span class="fact-label" data-i18n="res_f3_l">Focus</span>
+          <span class="fact-val" data-i18n="res_f3_v">Web · Systems · Streaming · Apps</span>
+        </div>
+        <div>
+          <span class="fact-label" data-i18n="res_f4_l">Mode &amp; Languages</span>
+          <span class="fact-val" data-i18n="res_f4_v">Make &amp; think · English / 中文</span>
+        </div>
+      </div>
+
+      <div class="resume-right">
+        <a href="https://yanyanm2323.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="res_cta">Visit Main Archive ↗</a>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>&copy; <span id="year">2026</span> Yanyan Miao. Hosted on GitHub Pages.</p>
-      <a href="#top">Back to top &uarr;</a>
+  <!-- Footer / Contact -->
+  <footer id="contact" class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <div class="mono" style="color: var(--rust);" data-i18n="foot_kicker">05 / CONTACT</div>
+        <h2 class="footer-title" data-i18n="foot_title">If you'd like to talk.</h2>
+      </div>
+
+      <div class="contact-list">
+        <div class="contact-row">
+          <a href="mailto:Yanyan.Miao24@student.xjtlu.edu.cn">Yanyan.Miao24@student.xjtlu.edu.cn</a>
+          <button class="copy-btn" type="button" data-copy="Yanyan.Miao24@student.xjtlu.edu.cn" data-i18n="copy_btn">Copy</button>
+        </div>
+        <div class="contact-row">
+          <a href="mailto:yanyanm2323@gmail.com">yanyanm2323@gmail.com</a>
+          <button class="copy-btn" type="button" data-copy="yanyanm2323@gmail.com" data-i18n="copy_btn">Copy</button>
+        </div>
+      </div>
+
+      <div>
+        <a href="#top" class="top-btn" aria-label="Back to top" title="Back to top">↑</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom mono">
+      <span>&copy; <span id="year">2026</span> YANYAN MIAO · HOSTED ON GITHUB PAGES</span>
+      <div class="footer-links">
+        <a href="https://github.com/yanyanm2323-art" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+        <a href="https://yanyanm2323.com/" target="_blank" rel="noopener noreferrer">YANYANM2323.COM ↗</a>
+      </div>
     </div>
   </footer>
 
